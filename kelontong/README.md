@@ -1,16 +1,60 @@
-# React + Vite
+# Kelontong Buah Iblis 🍎🍇
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A fun and interactive web app to explore **Devil Fruits**, add your favorites, and manage your account with login and registration. Built with **React**, **Vite**, **Tailwind CSS**, and **localStorage** for mock authentication.
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## Features
 
-## React Compiler
+- Browse Devil Fruits in a grid layout.
+- View fruit details on a dedicated page.
+- Add/remove fruits to/from favorites per user.
+- Register and login functionality (mocked via localStorage).
+- SweetAlert2 notifications for user-friendly feedback.
+- Stylish jumbotron, dark-themed cards, and responsive layout.
 
-The React Compiler is not enabled on this template. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+---
 
-## Expanding the ESLint configuration
+## Tech Stack
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- **React** (v18+)
+- **Vite** (fast development server)
+- **React Router DOM** (v6+)
+- **Tailwind CSS** (styling)
+- **SweetAlert2** (alerts & notifications)
+- **LocalStorage** (mock authentication & data storage)
+
+---
+
+## Installation
+
+1. **Clone the repository**
+
+```bash
+git clone https://github.com/your-username/kelontong-buah-iblis.git
+cd kelontong
+npm install
+npm run dev
+
+**Open your browser and visit:**
+http://localhost:5173
+
+---
+
+## Usage
+
+- **Home Page** – Browse all Devil Fruits.
+- **Detail Page** – Click a fruit to see its details and add it to favorites.
+- **Register** – Create a new account.
+- **Login** – Access your account.
+- **Favorites** – See and manage your favorite fruits.
+
+---
+
+## Notes
+
+- All data is stored locally using **localStorage**.
+- Authentication is **mocked**; no backend required.
+- **SweetAlert2** is used for alerts instead of default browser pop-ups.
+
+---

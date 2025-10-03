@@ -1,10 +1,12 @@
+import { Link } from "react-router-dom";
+
 export default function Navbar() {
   return (
     <nav className="bg-white border-b border-gray-200 dark:bg-black dark:border-gray-800 sticky top-0 z-50 w-full">
       <div className="w-full flex flex-wrap items-center justify-between px-6 py-4">
         
-        <a
-          href="/"
+        <Link
+          to="/"
           className="flex items-center space-x-3 rtl:space-x-reverse"
         >
           <img
@@ -15,7 +17,7 @@ export default function Navbar() {
           <span className="self-center text-xl font-bold tracking-wide text-black dark:text-white">
             KELONTONG
           </span>
-        </a>
+        </Link>
 
         
         <button
@@ -43,19 +45,25 @@ export default function Navbar() {
           </svg>
         </button>
 
-        
-        <div className="hidden w-full md:block md:w-auto" id="navbar-default">
+        {/* Menu */}
+        <div className="hidden w-full md:flex md:justify-center md:w-auto" id="navbar-default">
           <ul className="flex flex-col md:flex-row md:space-x-8 mt-4 md:mt-0">
-            {["Home", "About", "Favorites"].map((item) => (
-              <li key={item}>
-                <a
-                  href="#"
-                  className="block py-2 px-3 text-black hover:text-gray-600 md:p-0 dark:text-white dark:hover:text-gray-300"
-                >
-                  {item}
-                </a>
-              </li>
-            ))}
+            <li>
+              <Link
+                to="/"
+                className="block py-2 px-3 text-black hover:text-gray-600 md:p-0 dark:text-white dark:hover:text-gray-300"
+              >
+                Home
+              </Link>
+            </li>
+            <li>
+              <Link
+                to="/favorites"
+                className="block py-2 px-3 text-black hover:text-gray-600 md:p-0 dark:text-white dark:hover:text-gray-300"
+              >
+                Favorites
+              </Link>
+            </li>
           </ul>
         </div>
       </div>

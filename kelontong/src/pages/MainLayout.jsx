@@ -1,19 +1,15 @@
-import { Outlet } from "react-router-dom"; // ✅ import Outlet
-import Jumbotron from "../components/Jumbotron";
+import { Outlet, useLocation } from "react-router-dom";
 import Navbar from "../components/Navbar";
+import Jumbotron from "../components/Jumbotron";
 
 export default function MainLayout() {
+  const location = useLocation();
+
   return (
-    <div className="w-full min-h-screen bg-gray-900">
-      <Navbar />
-      
-      <Jumbotron />
-      
-      <main className="w-full">
-        
-        <Outlet />
-      </main>
-      
+    <div>
+      <Navbar />      
+      {location.pathname === "/" && <Jumbotron />}
+      <Outlet />
     </div>
   );
 }
